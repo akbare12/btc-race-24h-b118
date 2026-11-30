@@ -14,9 +14,11 @@ Semua hitungan uang BigInt (literal suffix `n`, variabel pelacak `peak` juga Big
 
 ## Hasil grade-local (dev window)
 
-- Net PnL: (diisi setelah grade)
-- Trade: (diisi setelah grade)
-- Max drawdown: (diisi setelah grade)
+- Net PnL: **+$10.670936** (return 1.07%; di 2x fees tetap +$10.045371)
+- Trade: 4, win rate 100%, 0 rejected
+- Max drawdown: 0.75%
+- Guardrails met (trades ≥ 1, DD ≤ 25%); L1 regrade reproduced byte for byte
+- Action log: `1903d310f7afb778a85daae20e83f6e80eecc8fe2a5d4ff27389769a58ea0138`
 
 ## Menjalankan
 
